@@ -83,7 +83,7 @@ if __name__ == "__main__":
 
     train_dataset = InpaintRewardDatasetRegressionGroup("train_group_all_nor", config['root_path'])
     valid_dataset = InpaintRewardDatasetRegressionGroup("valid_group_all_nor", config['root_path'])
-    test_dataset = InpaintRewardDatasetRegressionGroup("valid_group_all_nor", config['root_path'])
+    test_dataset = InpaintRewardDatasetRegressionGroup("test_group_all_nor", config['root_path'])
    
     
     if opts.distributed:

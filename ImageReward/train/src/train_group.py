@@ -93,7 +93,7 @@ if __name__ == "__main__":
 
     train_dataset = InpaintRewardDatasetGroup("train_group_all_nor", config['root_path'])
     valid_dataset = InpaintRewardDatasetGroup("valid_group_all_nor", config['root_path'])
-    test_dataset = InpaintRewardDatasetGroup("valid_group_all_nor", config['root_path'])
+    test_dataset = InpaintRewardDatasetGroup("test_group_all_nor", config['root_path'])
    
     
     if opts.distributed:
